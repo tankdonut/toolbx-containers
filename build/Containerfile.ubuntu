@@ -1,7 +1,7 @@
 ARG UBUNTU_VERSION
 
 # hadolint ignore=DL3007
-FROM ghcr.io/tankdonut/tools:latest@sha256:26639c02e87e678658d08f4ae18d5a1b70718a9626f1f22b78cbfa7136d124d4 as tools
+FROM ghcr.io/tankdonut/tools:latest@sha256:168a6888d210927dbf93e8229109c9ea818e5f2ec7fa40dbe65dcb605e793d7f as tools
 
 FROM docker.io/library/ubuntu:${UBUNTU_VERSION}
 
