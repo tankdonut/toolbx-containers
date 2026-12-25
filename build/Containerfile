@@ -1,7 +1,7 @@
 ARG FEDORA_VERSION
 
 # hadolint ignore=DL3007
-FROM ghcr.io/tankdonut/tools:latest@sha256:430fe35130a7b731aae3d61619aa99cc5a5776802e1a5cceef03bbd41c6124a9 as tools
+FROM ghcr.io/tankdonut/tools:latest@sha256:81103c461eb81d81cd91aeec12be1d1552a35e7b94f0fd8673bd78d25da5e854 as tools
 
 FROM quay.io/fedora/fedora-toolbox:${FEDORA_VERSION}
 
